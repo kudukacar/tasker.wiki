@@ -2,20 +2,20 @@ Our components are organized as follows:
 
 Root App NavBar (main component goes here) Footer The following routes, defined in App, will render components between NavBar and Footer.
 
-/login
-SessionForm
+## /login
+### SessionForm
 
-/signup
-SessionForm
+## /signup
+### SessionForm
 
-/taskCategories
-TaskCategoryIndex
+## /taskCategories
+### TaskCategoryIndex
 
-/users/tasks
-User's tasks
+## /users/tasks
+### User's tasks
 
-/tasks/new
-TaskForm
+## /tasks/new
+### TaskForm
 
-/taskers/:taskCategoryId
-Taskers and associated information for a particular task category
+## /taskers/:taskCategoryId
+### Taskers and associated information for a particular task category
