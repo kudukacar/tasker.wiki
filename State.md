@@ -14,16 +14,9 @@
         last_name: username,
         email: "user@gmail.com",
         task_ids: [1, 3],        
-      },
-    },
-    **tasker**: {
-      1: {
-        id: 1,
-        first_name: "Task",
-        last_name_initial: "T",
-        skills_description: "Home improvement expert for over 20 years",
         image_url:"www.photo.com" (from AWS)
-        task_category_ids_hourly_rates: [{1:40}, {3:60}],        
+        task_category_ids: [1, 3],
+        tasker
       },
     },
     **tasks**: {
