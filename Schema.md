@@ -6,7 +6,6 @@
 * zipcode: integer, not null
 * password_digest: string, not null
 * session_token: string, not null, indexed, unique
-* skills_description: string
 * tasker: boolean, not null
 * created_at: date time
 * updated_at: date time
@@ -25,7 +24,7 @@
 * created_at: date time
 * updated_at: date time
 
-### Task_categories
+### Categories
 * id: integer, not null, primary key
 * title: string, not null
 * created_at: date time
@@ -33,8 +32,9 @@
 
 ### Tasker_task_categories
 * id: integer, not null, primary key
-* task_type_id: integer, not null, foreign key
+* task_category_id: integer, not null, foreign key
 * tasker_id: integer, not null, foreign key
 * hourly_rate: integer, not null
+* skills_description: string, not null
 * created_at: date time
 * updated_at: date time
