@@ -23,7 +23,7 @@
         last_name_initial: "T",
         skills_description: "Home improvement expert for over 20 years",
         image_url:"www.photo.com" (from AWS)
-        task_type_ids_hourly_rates: [{1:40}, {3:60}],        
+        task_category_ids_hourly_rates: [{1:40}, {3:60}],        
       },
     },
     **tasks**: {
