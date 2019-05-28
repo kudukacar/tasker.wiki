@@ -26,7 +26,7 @@
 
 ### Categories
 * id: integer, not null, primary key
-* title: string, not null
+* title: string, not null, indexed, unique
 * created_at: date time
 * updated_at: date time
 
