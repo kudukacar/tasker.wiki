@@ -10,6 +10,7 @@
 
 ### Choose a task category (06/02/2019, 1 day)
 * Users choose a task category from a list
+* Tasker index filtered based on task categories
 
 ### Book a task (06/03/2019,3 days)
 * Logged in users book tasks
@@ -24,7 +25,7 @@
 
 ### View tasks (06/06/2019, 1 day)
 * Logged in users view their tasks and associated information such as task date, tasker, task status, task hourly rate
-* Logged in users cancel tasks as needed
+* Logged in users cancel their tasks as needed
 
 ### Bonus: see tasker reviews
 * Users view tasker reviews to inform choosing a task
