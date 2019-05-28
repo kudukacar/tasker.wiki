@@ -18,6 +18,7 @@
         image_url:"www.photo.com" (from AWS)
         task_category_ids: [1, 3],
         tasker: true,
+        zipcode: 11004,
       },
     },
     **tasks**: {
