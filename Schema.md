@@ -6,10 +6,10 @@
 * zipcode: integer, not null
 * password_digest: string, not null
 * session_token: string, not null, indexed, unique
-* skills_description: string, not null
+* skills_description: string
 * tasker: boolean, not null
-* created_at: date time, not null
-* updated_at: date time, not null
+* created_at: date time
+* updated_at: date time
 
 ### Tasks
 * id: integer, not null, primary key
@@ -22,19 +22,19 @@
 * size: string, not null
 * start address: string, not null
 * end address: string
-* created_at: date time, not null
-* updated_at: date time, not null
+* created_at: date time
+* updated_at: date time
 
 ### Task_categories
 * id: integer, not null, primary key
 * title: string, not null
-* created_at: date time, not null
-* updated_at: date time, not null
+* created_at: date time
+* updated_at: date time
 
 ### Tasker_task_categories
 * id: integer, not null, primary key
 * task_type_id: integer, not null, foreign key
 * tasker_id: integer, not null, foreign key
 * hourly_rate: integer, not null
-* created_at: date time, not null
-* updated_at: date time, not null
+* created_at: date time
+* updated_at: date time
