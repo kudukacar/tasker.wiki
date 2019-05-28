@@ -5,6 +5,7 @@
       1: {
         id: 1,
         title: "home improvement",
+        tasker_ids: [1, 3],
       },
     },
     **users**: {
@@ -16,7 +17,7 @@
         task_ids: [1, 3],        
         image_url:"www.photo.com" (from AWS)
         task_category_ids: [1, 3],
-        tasker
+        tasker: true,
       },
     },
     **tasks**: {
@@ -30,6 +31,15 @@
         size:"small",
         status: "booked",
         date: 06/06/2019
+      },
+    }
+    **tasker_task_categories**: {
+      1: {
+        id: 1,
+        user_id: 1,
+        task_category_id: 1,
+        skills_description: "experienced plumber",
+        hourly_rate: 50,
       },
     }
   },
